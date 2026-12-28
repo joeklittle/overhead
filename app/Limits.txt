@@ -1,0 +1,62 @@
+# What it can and cannot do
+Ordinary sound does not say what belongs on the ceiling. Overhead works it out from the sound itself, so the result is a good estimate, not a studio's Atmos mix.
+- Goes up: rain, wind, crowds, echo, room sound and the airy part of music.
+- Stays down: voices, shots, steps, engines and everything else with a clear direction. Bass stays down too.
+- Nothing is invented. A helicopter is only above you if the film's own sound already spreads it around you.
+- It can be fooled. Two different steady sounds at the same time, one left and one right, such as two running engines, look like rain to it and go up too.
+- The ceiling sound has four fixed places. A studio can also cut out a single sound and fly it across the room. Overhead cannot.
+- 5.1 and 7.1: the ceiling sound is taken out of the existing channels, and everything still adds up to the original. For film files that is measured every time. Only very loud places are turned down a little for a moment.
+- Stereo has less to work with, and the new channels add up to the original closely, not exactly. Mono stays in the middle, with only a trace of room sound.
+- From a DTS:X track, Overhead can only read the 7.1 sound, with the film's own ceiling sounds mixed into it. If your soundbar or receiver plays DTS:X, prefer the original track.
+
+# Playing films and games
+- This needs no program made by Dolby. Overhead makes the ceiling sound on this PC while the film or game plays, and sends it over HDMI. The TV's own apps cannot use it.
+- Nobody has tried this with real ceiling speakers yet, only in simulation and with a stereo output.
+- Windows sends separate ceiling channels to a soundbar or receiver only through a spatial sound format. Overhead uses the one that is switched on. DTS:X for home theater comes from DTS and is free on Windows 11. It is part of the program DTS Sound Unbound in the Microsoft Store.
+- Windows offers DTS:X only if the soundbar or receiver and the driver of the graphics card both report it. If a TV lies in between, it has to pass DTS:X on, and many TVs do not. The line under Play on says so if Windows does not offer it.
+- While DTS:X for home theater is switched on, all sound of this PC goes out as DTS:X.
+- Without such a format, Overhead plays plain 7.1, 5.1 or stereo, whatever the device takes. Through many TVs that is only stereo. Nothing of Overhead's reaches the ceiling then, so films are better played the usual way.
+- Whether your equipment really plays the ceiling channels is something only your ears can tell. Test the speakers plays noise in one place after the other and names each place. A soundbar can share a place between several of its speakers.
+- Films play in VLC, a free player, and the picture comes from this PC. VLC shows HDR10 if HDR is switched on in Windows. No sign was found that it shows Dolby Vision.
+- Films that already have Atmos are not played this way. Play them straight to your soundbar or receiver.
+- It needs a virtual sound device as a stopover. Steam Streaming Speakers cost nothing. They come with Steam: play a game from this PC once on another device with the app Steam Link. If Steam then asks on this PC to update its audio driver, agree. Virtual Audio Cable costs about $30, and its trial version speaks reminders into the sound after 30 minutes.
+- Sound arrives later: about 45 ms in Overhead, plus Windows and the receiver. For Atmos over HDMI, some people report 200 ms or more in total. For DTS:X, no measurement was found. In films the picture waits for the sound, and you can set how long.
+- Programs that take over the sound device ("exclusive mode") and protected films cannot be caught.
+
+# Games
+- Changing a game's sound files does not make it Atmos. The files are single sounds. The game decides while it runs where each one is, then mixes everything down to stereo, 5.1 or 7.1. Height is lost at that point, whatever the files contain.
+- What works is the page "Play films and games". It takes the finished sound and spreads it to the ceiling. So height is an estimate there too.
+- Many receivers can spread game sound to the ceiling by themselves (Dolby Surround, DTS Neural:X), without Overhead's delay. Try that first.
+- The delay is fine for story games, but not for fast shooters or music games.
+- Some older games (DirectSound3D, EAX, OpenAL) can give real height with DSOAL and OpenAL Soft. That means putting files into the game's folder. Do not do it with online games: cheat protection may block you.
+- Overhead does not touch the game. Whether a certain online game objects to its sound being caught this way is not known.
+
+# Making film files
+- A new film gets a DTS:X track. No program made by Dolby is needed for that, and there is nothing to do by hand.
+- Overhead makes no films with Dolby Atmos. So if your soundbar or receiver takes no DTS:X, new film files bring you no ceiling sound.
+- The track is made by harlettizer, a free program by an independent developer. DTS has not approved it. Overhead runs it locked up: without network, and without a way to your files.
+- Overhead compares every sample of the track with the sound that it was made from. The one thing that no program here can read is what sends the ceiling channels to the ceiling. In short test films, a soundbar with ceiling speakers played them from above.
+- Two owners of other receivers heard a few short clicks in whole films with harlettizer's tracks. Should you hear some, choose the old sound track. It is still in the film.
+- If a film has only stereo sound, its new track plays 3 dB quieter than the old one. A voice that comes from both sides moves to the center speaker, and there has to be room for it there. Turn the volume up a little.
+- The new film is a copy with one more sound track, always as MKV. DTS:X is lossless and takes much room: a two-hour film usually grows by 4 to 5 GB. One film of 1.7 GB became 5.8 GB. As long as you keep the originals, they need their room as well.
+- While a two-hour film is in work, 24 GB must be free on the drive with the work folder. If the new film goes to the same drive, it can be more: the size of the film plus 13 GB. Afterwards only Overhead's list of films stays in the work folder. Its drive has to be one of this PC, with the file system NTFS. A film waits until there is room, and also until its own drive has room for the new film. Meanwhile others go on.
+- Protected films cannot be converted: Netflix, Disney+ and the like, and encrypted discs.
+- Disc folders and disc images (BDMV, VIDEO_TS, ISO) are left out. Overhead takes a film only as one file.
+- One sound track per film is converted, in your language. "Other track" picks a different one.
+- A TV recording can hold several programs at once. The new film has only the one that its sound track belongs to.
+- Tracks that begin only in the middle of a recording, such as the subtitles of some DVDs, are not in the new film. The film's entry says so. Data tracks, such as the measured values of a camera, are never copied.
+
+# Playing the new files
+- You need a soundbar or receiver that plays DTS:X, and a player that passes the sound on untouched. In Plex, the film has to run as Direct Play, and if the Plex app has a setting Passthrough, set it to HDMI, not Optical. If the player converts the sound, the ceiling is gone.
+- If the player is connected to a TV, the TV has to pass DTS on as well, over eARC. Many TVs do not. Then connect the player straight to the soundbar or receiver.
+- Tried in December 2026, on one streaming device with Android TV: the Plex app passes DTS:X on. The free player Kodi does it too, but has to be set to pass DTS on. Other devices were not tried.
+- Equipment that knows DTS, but not DTS:X, plays the 7.1 or 5.1 sound in the track, without separate ceiling channels. Equipment without DTS stays silent or converts the sound. Then choose the old track.
+- Players pick the new track because it comes first. The old sound tracks stay in the film, right behind it.
+- Plex shows the old and the new film as one title with two versions and picks one by itself. Choose the new one with "Watch Version" or "Play Version", which can be behind three dots. It is the one with more Mbps. Or save new films to a folder of their own (Settings) and make that a separate Plex library.
+- Many soundbars and receivers spread ordinary sound to the ceiling by themselves (Dolby Surround, DTS Neural:X). Compare the two at the same loudness. If you prefer that way, you do not need this for films.
+
+# License and liability
+- Overhead is free software under the MIT License. Anybody may use, change and pass it on, also for business. The text of the license comes with the download.
+- It comes "as is", without any warranty. You use it at your own risk. As far as the law allows, its authors are not liable for anything that comes of using it, such as lost files, damaged equipment, damaged hearing, or claims by others.
+- Make sure that you have the right to convert your films. DTS:X can be covered by patents, and this license gives you no rights to them.
+- Overhead has nothing to do with Dolby or DTS. Their names are trademarks. They stand here only to say what works with what.

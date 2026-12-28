@@ -1,0 +1,4 @@
+# The programs hold some of these files as they are. With other line ends they would not come out bit for bit the same.
+* text=auto eol=lf
+*.ico binary
+*.png binary

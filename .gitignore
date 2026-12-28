@@ -1,0 +1,13 @@
+# What the build scripts and the tests make
+/build/
+/dist/
+__pycache__/
+
+# Programs of others are not part of this project
+/harlettizer/*
+!/harlettizer/About this folder.txt
+/tests/samples/
+
+# What the app writes next to itself
+Overhead settings.json
+Overhead note.txt

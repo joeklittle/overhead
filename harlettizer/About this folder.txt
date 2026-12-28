@@ -1,0 +1,20 @@
+harlettizer 0.2.0 turns the sound that Overhead has worked out into a DTS:X track.
+It is a program of its own, written by somebody else. Overhead only starts it.
+
+Where to get it
+  https://github.com/harletty/harlettizer/releases/tag/v0.2.0
+  File: harlettizer-v0.2.0-windows-x86_64.zip
+        2,746,739 bytes, SHA-256 d1bb9e33a65baed9c24c32c07fbcff54783acd3d8714571b46c9e2e3035d6e0c
+  Put harlettizer.exe from it into this folder.
+        6,983,680 bytes, SHA-256 93700de79c9847196e72d013a6e6ff246218f60e087ec4b3a95f59c820468c86
+
+What Overhead does with it
+  Overhead starts it only if the program file has exactly this checksum. It runs locked up: without network, and without
+  a way to your files, except for the sound that it is to encode. Then Overhead compares every sample of the track with
+  that sound.
+  A newer version of harlettizer is not started. It needs a newer version of Overhead.
+
+License
+  harlettizer is under the GNU General Public License, version 3 or later, not under Overhead's license. The text comes in
+  the same download. Whoever passes harlettizer.exe on has to follow that license. The source text is here:
+  https://github.com/harletty/harlettizer
